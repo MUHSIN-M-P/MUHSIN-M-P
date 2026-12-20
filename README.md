@@ -148,7 +148,8 @@
 
 | 📦 Repository | 💬 Commit &amp; Message | 🕒 When |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[MUHSIN-M-P/MUHSIN-M-P](https://github.com/MUHSIN-M-P/MUHSIN-M-P)** | [`be48a37`](https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/be48a37f2bac6b4c88f5f7164711897029db2252) 📝 Auto-update contributions in README [skip ci] | `12/18/2026` |
+| **[cscnitc/inductions26](https://github.com/cscnitc/inductions26)** | [`82aff60`](https://github.com/cscnitc/inductions26/commit/82aff60ccbaeddd9e04c8bef3e6117805cfe9949) Fix grammar in README.md for crypto section | `12/19/2026` |
+| **[MUHSIN-M-P/MUHSIN-M-P](https://github.com/MUHSIN-M-P/MUHSIN-M-P)** | [`4f9d386`](https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/4f9d3866a4b4d6f69087272c84650e55ba14f255) 📝 Auto-update contributions in README [skip ci] | `12/19/2026` |
 | **[cscnitc/blog-site](https://github.com/cscnitc/blog-site)** | [`1bf008f`](https://github.com/cscnitc/blog-site/commit/1bf008fe65476e8d5e3419185866ccf270fb6926) Removed duplicate header | `11/23/2026` |
 | **[MUHSIN-M-P/HyprQuickFrame](https://github.com/MUHSIN-M-P/HyprQuickFrame)** | [`23d6f4d`](https://github.com/MUHSIN-M-P/HyprQuickFrame/commit/23d6f4dec3151a3757e7547033073968842a4c1e) Remove leftover temp files | `11/14/2026` |
 | **[MUHSIN-M-P/eXpServer-Networks-Lab-NITC](https://github.com/MUHSIN-M-P/eXpServer-Networks-Lab-NITC)** | [`978f822`](https://github.com/MUHSIN-M-P/eXpServer-Networks-Lab-NITC/commit/978f822cc8a94c134829a29dbb25851e2c36db07) completed upto stage 19 | `11/10/2026` |
@@ -165,7 +166,6 @@
 | **[MUHSIN-M-P/Code-Track---DBMS-mini-Project](https://github.com/MUHSIN-M-P/Code-Track---DBMS-mini-Project)** | [`b89f288`](https://github.com/MUHSIN-M-P/Code-Track---DBMS-mini-Project/commit/b89f288516762ddf0957696917aceb615346a7bb) coding window | `4/6/2026` |
 | **[MUHSIN-M-P/CodeSquad-CP-DSA-Tracker](https://github.com/MUHSIN-M-P/CodeSquad-CP-DSA-Tracker)** | [`a974d40`](https://github.com/MUHSIN-M-P/CodeSquad-CP-DSA-Tracker/commit/a974d4064d95ba7640d9d8173fcce439a65e421c) some fixes and advancements in leetcode fetching | `1/19/2026` |
 | **[MUHSIN-M-P/Server-uptime-Monitor](https://github.com/MUHSIN-M-P/Server-uptime-Monitor)** | [`490ca0a`](https://github.com/MUHSIN-M-P/Server-uptime-Monitor/commit/490ca0ae4851f6f036a167c0fc87c3dc45ce6cc3) Update README.md | `1/3/2026` |
-| **[MUHSIN-M-P/csc-blog-site](https://github.com/MUHSIN-M-P/csc-blog-site)** | [`3b9f6d1`](https://github.com/MUHSIN-M-P/csc-blog-site/commit/3b9f6d1a85d9e33ca89d7f518455292d19ba3fbe) major update with all needs | `12/8/2025` |
 
 <!--END_CONTRIBUTED_REPOS-->
 
