@@ -1,10 +1,10 @@
 {
   "MUHSIN-M-P/MUHSIN-M-P": {
     "repo": "MUHSIN-M-P/MUHSIN-M-P",
-    "sha": "4f9d3866a4b4d6f69087272c84650e55ba14f255",
+    "sha": "ca6e233f1aeacf39bb6ce0cccc6868fdac3e2841",
     "message": "📝 Auto-update contributions in README [skip ci]",
-    "date": "2026-12-19T03:39:21Z",
-    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/4f9d3866a4b4d6f69087272c84650e55ba14f255"
+    "date": "2026-12-20T03:23:28Z",
+    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/ca6e233f1aeacf39bb6ce0cccc6868fdac3e2841"
   },
   "IEEE-SB-NITC/ieee-sb-nitc": {
     "repo": "IEEE-SB-NITC/ieee-sb-nitc",
@@ -201,5 +201,12 @@
     "message": "Fix grammar in README.md for crypto section",
     "date": "2026-12-19T11:40:46Z",
     "url": "https://github.com/cscnitc/inductions26/commit/82aff60ccbaeddd9e04c8bef3e6117805cfe9949"
+  },
+  "cscnitc/inductions25": {
+    "repo": "cscnitc/inductions25",
+    "sha": "3ffc9f05c622e878586de46caaaafb11c5fbc3c2",
+    "message": "Delete CNAME",
+    "date": "2026-12-18T16:01:43Z",
+    "url": "https://github.com/cscnitc/inductions25/commit/3ffc9f05c622e878586de46caaaafb11c5fbc3c2"
   }
 }
