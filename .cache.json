@@ -1,10 +1,10 @@
 {
   "MUHSIN-M-P/MUHSIN-M-P": {
     "repo": "MUHSIN-M-P/MUHSIN-M-P",
-    "sha": "936e1c5e95e89a598d819c841a8e14c4fd5e727c",
+    "sha": "02017e6f23a0afe9a29c0f6a1f10d25ab2b03816",
     "message": "📝 Auto-update contributions in README [skip ci]",
-    "date": "2026-12-21T03:43:57Z",
-    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/936e1c5e95e89a598d819c841a8e14c4fd5e727c"
+    "date": "2026-12-22T05:17:33Z",
+    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/02017e6f23a0afe9a29c0f6a1f10d25ab2b03816"
   },
   "IEEE-SB-NITC/ieee-sb-nitc": {
     "repo": "IEEE-SB-NITC/ieee-sb-nitc",
@@ -208,5 +208,12 @@
     "message": "Delete CNAME",
     "date": "2026-12-18T16:01:43Z",
     "url": "https://github.com/cscnitc/inductions25/commit/3ffc9f05c622e878586de46caaaafb11c5fbc3c2"
+  },
+  "MUHSIN-M-P/homelab-server-frontend": {
+    "repo": "MUHSIN-M-P/homelab-server-frontend",
+    "sha": "5783e77316fe37d005cb0c3a2ed56117c5301028",
+    "message": "Tune heartbeat detection to 60 s + 5 s grace with 5 s/30 s polling",
+    "date": "2026-12-22T14:00:34Z",
+    "url": "https://github.com/MUHSIN-M-P/homelab-server-frontend/commit/5783e77316fe37d005cb0c3a2ed56117c5301028"
   }
 }

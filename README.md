@@ -148,7 +148,8 @@
 
 | 📦 Repository | 💬 Commit &amp; Message | 🕒 When |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[MUHSIN-M-P/MUHSIN-M-P](https://github.com/MUHSIN-M-P/MUHSIN-M-P)** | [`936e1c5`](https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/936e1c5e95e89a598d819c841a8e14c4fd5e727c) 📝 Auto-update contributions in README [skip ci] | `12/21/2026` |
+| **[MUHSIN-M-P/homelab-server-frontend](https://github.com/MUHSIN-M-P/homelab-server-frontend)** | [`5783e77`](https://github.com/MUHSIN-M-P/homelab-server-frontend/commit/5783e77316fe37d005cb0c3a2ed56117c5301028) Tune heartbeat detection to 60 s + 5 s grace with 5 s/30 s polling | `12/22/2026` |
+| **[MUHSIN-M-P/MUHSIN-M-P](https://github.com/MUHSIN-M-P/MUHSIN-M-P)** | [`02017e6`](https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/02017e6f23a0afe9a29c0f6a1f10d25ab2b03816) 📝 Auto-update contributions in README [skip ci] | `12/22/2026` |
 | **[cscnitc/inductions26](https://github.com/cscnitc/inductions26)** | [`82aff60`](https://github.com/cscnitc/inductions26/commit/82aff60ccbaeddd9e04c8bef3e6117805cfe9949) Fix grammar in README.md for crypto section | `12/19/2026` |
 | **[cscnitc/inductions25](https://github.com/cscnitc/inductions25)** | [`3ffc9f0`](https://github.com/cscnitc/inductions25/commit/3ffc9f05c622e878586de46caaaafb11c5fbc3c2) Delete CNAME | `12/18/2026` |
 | **[cscnitc/blog-site](https://github.com/cscnitc/blog-site)** | [`1bf008f`](https://github.com/cscnitc/blog-site/commit/1bf008fe65476e8d5e3419185866ccf270fb6926) Removed duplicate header | `11/23/2026` |
@@ -165,7 +166,6 @@
 | **[MUHSIN-M-P/NITC-Base--DBMS](https://github.com/MUHSIN-M-P/NITC-Base--DBMS)** | [`1665dc7`](https://github.com/MUHSIN-M-P/NITC-Base--DBMS/commit/1665dc7a61d7c90b55efb9af5530cad887507acf) updated readme | `6/16/2026` |
 | **[MUHSIN-M-P/Secure-Container-Access-Manager](https://github.com/MUHSIN-M-P/Secure-Container-Access-Manager)** | [`140e1c0`](https://github.com/MUHSIN-M-P/Secure-Container-Access-Manager/commit/140e1c0d61e5904fd0d2fa155d24f0619762e6b0) some fixes for sql schema and typo fixed | `5/22/2026` |
 | **[MUHSIN-M-P/Code-Track---DBMS-mini-Project](https://github.com/MUHSIN-M-P/Code-Track---DBMS-mini-Project)** | [`b89f288`](https://github.com/MUHSIN-M-P/Code-Track---DBMS-mini-Project/commit/b89f288516762ddf0957696917aceb615346a7bb) coding window | `4/6/2026` |
-| **[MUHSIN-M-P/CodeSquad-CP-DSA-Tracker](https://github.com/MUHSIN-M-P/CodeSquad-CP-DSA-Tracker)** | [`a974d40`](https://github.com/MUHSIN-M-P/CodeSquad-CP-DSA-Tracker/commit/a974d4064d95ba7640d9d8173fcce439a65e421c) some fixes and advancements in leetcode fetching | `1/19/2026` |
 
 <!--END_CONTRIBUTED_REPOS-->
 
