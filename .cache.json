@@ -1,10 +1,10 @@
 {
   "MUHSIN-M-P/MUHSIN-M-P": {
     "repo": "MUHSIN-M-P/MUHSIN-M-P",
-    "sha": "02017e6f23a0afe9a29c0f6a1f10d25ab2b03816",
+    "sha": "853a798b09577ef7d3db20989763d6e375eef5c5",
     "message": "📝 Auto-update contributions in README [skip ci]",
-    "date": "2026-12-22T05:17:33Z",
-    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/02017e6f23a0afe9a29c0f6a1f10d25ab2b03816"
+    "date": "2026-12-23T04:33:59Z",
+    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/853a798b09577ef7d3db20989763d6e375eef5c5"
   },
   "IEEE-SB-NITC/ieee-sb-nitc": {
     "repo": "IEEE-SB-NITC/ieee-sb-nitc",
@@ -36,10 +36,10 @@
   },
   "cscnitc/blog-site": {
     "repo": "cscnitc/blog-site",
-    "sha": "1bf008fe65476e8d5e3419185866ccf270fb6926",
-    "message": "Removed duplicate header",
-    "date": "2026-11-23T15:38:18Z",
-    "url": "https://github.com/cscnitc/blog-site/commit/1bf008fe65476e8d5e3419185866ccf270fb6926"
+    "sha": "1c413ddf0f25540b6320d901948ec409440c10b0",
+    "message": "added hackchess paper",
+    "date": "2026-12-22T15:22:58Z",
+    "url": "https://github.com/cscnitc/blog-site/commit/1c413ddf0f25540b6320d901948ec409440c10b0"
   },
   "MUHSIN-M-P/AImove": {
     "repo": "MUHSIN-M-P/AImove",
