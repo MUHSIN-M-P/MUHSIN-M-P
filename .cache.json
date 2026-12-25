@@ -1,10 +1,10 @@
 {
   "MUHSIN-M-P/MUHSIN-M-P": {
     "repo": "MUHSIN-M-P/MUHSIN-M-P",
-    "sha": "853a798b09577ef7d3db20989763d6e375eef5c5",
+    "sha": "2f6693dd840443c13bbf0a83732dc0964cbc0a67",
     "message": "📝 Auto-update contributions in README [skip ci]",
-    "date": "2026-12-23T04:33:59Z",
-    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/853a798b09577ef7d3db20989763d6e375eef5c5"
+    "date": "2026-12-24T04:40:30Z",
+    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/2f6693dd840443c13bbf0a83732dc0964cbc0a67"
   },
   "IEEE-SB-NITC/ieee-sb-nitc": {
     "repo": "IEEE-SB-NITC/ieee-sb-nitc",
@@ -197,10 +197,10 @@
   },
   "cscnitc/inductions26": {
     "repo": "cscnitc/inductions26",
-    "sha": "82aff60ccbaeddd9e04c8bef3e6117805cfe9949",
-    "message": "Fix grammar in README.md for crypto section",
-    "date": "2026-12-19T11:40:46Z",
-    "url": "https://github.com/cscnitc/inductions26/commit/82aff60ccbaeddd9e04c8bef3e6117805cfe9949"
+    "sha": "9f1e19da4134efd065460a39acf3bd4e71b76331",
+    "message": "README space fix + added images to crypto and bonus tasks",
+    "date": "2026-12-24T23:42:17Z",
+    "url": "https://github.com/cscnitc/inductions26/commit/9f1e19da4134efd065460a39acf3bd4e71b76331"
   },
   "cscnitc/inductions25": {
     "repo": "cscnitc/inductions25",
