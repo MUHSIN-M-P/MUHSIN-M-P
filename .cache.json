@@ -1,10 +1,10 @@
 {
   "MUHSIN-M-P/MUHSIN-M-P": {
     "repo": "MUHSIN-M-P/MUHSIN-M-P",
-    "sha": "3f4ba17246a2df39430ae68cf5d44e2c7cb2ea3b",
+    "sha": "e69677e79989e103b7a5f58b549a379ef83f386a",
     "message": "📝 Auto-update contributions in README [skip ci]",
-    "date": "2026-12-26T04:20:00Z",
-    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/3f4ba17246a2df39430ae68cf5d44e2c7cb2ea3b"
+    "date": "2026-12-27T03:58:53Z",
+    "url": "https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/e69677e79989e103b7a5f58b549a379ef83f386a"
   },
   "IEEE-SB-NITC/ieee-sb-nitc": {
     "repo": "IEEE-SB-NITC/ieee-sb-nitc",
@@ -218,9 +218,16 @@
   },
   "MUHSIN-M-P/focusfeed": {
     "repo": "MUHSIN-M-P/focusfeed",
-    "sha": "2173bc1228273bb3f8831d7d828d91c87718d1e8",
-    "message": "feat(phase4): add options UI, popup redesign, icons and docs",
-    "date": "2026-12-25T13:40:50Z",
-    "url": "https://github.com/MUHSIN-M-P/focusfeed/commit/2173bc1228273bb3f8831d7d828d91c87718d1e8"
+    "sha": "60b7922ac9e31457cb640387b9a7d3e1a5fa928a",
+    "message": "fix: sync popup/content state live and restore hidden DOM on toggle-off",
+    "date": "2026-12-27T16:44:08Z",
+    "url": "https://github.com/MUHSIN-M-P/focusfeed/commit/60b7922ac9e31457cb640387b9a7d3e1a5fa928a"
+  },
+  "MUHSIN-M-P/lens-overlay": {
+    "repo": "MUHSIN-M-P/lens-overlay",
+    "sha": "87c52f2585c07ca5cac81f0fa6f91b819fec4ab6",
+    "message": "first commit",
+    "date": "2026-12-27T13:28:29Z",
+    "url": "https://github.com/MUHSIN-M-P/lens-overlay/commit/87c52f2585c07ca5cac81f0fa6f91b819fec4ab6"
   }
 }

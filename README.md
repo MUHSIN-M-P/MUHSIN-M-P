@@ -148,8 +148,9 @@
 
 | 📦 Repository | 💬 Commit &amp; Message | 🕒 When |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[MUHSIN-M-P/MUHSIN-M-P](https://github.com/MUHSIN-M-P/MUHSIN-M-P)** | [`3f4ba17`](https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/3f4ba17246a2df39430ae68cf5d44e2c7cb2ea3b) 📝 Auto-update contributions in README [skip ci] | `12/26/2026` |
-| **[MUHSIN-M-P/focusfeed](https://github.com/MUHSIN-M-P/focusfeed)** | [`2173bc1`](https://github.com/MUHSIN-M-P/focusfeed/commit/2173bc1228273bb3f8831d7d828d91c87718d1e8) feat(phase4): add options UI, popup redesign, icons and docs | `12/25/2026` |
+| **[MUHSIN-M-P/focusfeed](https://github.com/MUHSIN-M-P/focusfeed)** | [`60b7922`](https://github.com/MUHSIN-M-P/focusfeed/commit/60b7922ac9e31457cb640387b9a7d3e1a5fa928a) fix: sync popup/content state live and restore hidden DOM on toggle-off | `12/27/2026` |
+| **[MUHSIN-M-P/lens-overlay](https://github.com/MUHSIN-M-P/lens-overlay)** | [`87c52f2`](https://github.com/MUHSIN-M-P/lens-overlay/commit/87c52f2585c07ca5cac81f0fa6f91b819fec4ab6) first commit | `12/27/2026` |
+| **[MUHSIN-M-P/MUHSIN-M-P](https://github.com/MUHSIN-M-P/MUHSIN-M-P)** | [`e69677e`](https://github.com/MUHSIN-M-P/MUHSIN-M-P/commit/e69677e79989e103b7a5f58b549a379ef83f386a) 📝 Auto-update contributions in README [skip ci] | `12/27/2026` |
 | **[cscnitc/inductions26](https://github.com/cscnitc/inductions26)** | [`9f1e19d`](https://github.com/cscnitc/inductions26/commit/9f1e19da4134efd065460a39acf3bd4e71b76331) README space fix + added images to crypto and bonus tasks | `12/24/2026` |
 | **[cscnitc/blog-site](https://github.com/cscnitc/blog-site)** | [`1c413dd`](https://github.com/cscnitc/blog-site/commit/1c413ddf0f25540b6320d901948ec409440c10b0) added hackchess paper | `12/22/2026` |
 | **[MUHSIN-M-P/homelab-server-frontend](https://github.com/MUHSIN-M-P/homelab-server-frontend)** | [`5783e77`](https://github.com/MUHSIN-M-P/homelab-server-frontend/commit/5783e77316fe37d005cb0c3a2ed56117c5301028) Tune heartbeat detection to 60 s + 5 s grace with 5 s/30 s polling | `12/22/2026` |
@@ -165,7 +166,6 @@
 | **[MUHSIN-M-P/Project-FindMyFriend](https://github.com/MUHSIN-M-P/Project-FindMyFriend)** | [`f3cdbe2`](https://github.com/MUHSIN-M-P/Project-FindMyFriend/commit/f3cdbe2087b1eb62ad97b90bbb5505ac4b614ecb) cors issue for token fixed | `7/9/2026` |
 | **[MUHSIN-M-P/Quiz-app-Web-Development](https://github.com/MUHSIN-M-P/Quiz-app-Web-Development)** | [`1620627`](https://github.com/MUHSIN-M-P/Quiz-app-Web-Development/commit/1620627605605bd84cb9127be397db7499e0c8d4) fix: resolve security vulnerabilities via package overrides | `6/25/2026` |
 | **[MUHSIN-M-P/NITC-Base--DBMS](https://github.com/MUHSIN-M-P/NITC-Base--DBMS)** | [`1665dc7`](https://github.com/MUHSIN-M-P/NITC-Base--DBMS/commit/1665dc7a61d7c90b55efb9af5530cad887507acf) updated readme | `6/16/2026` |
-| **[MUHSIN-M-P/Secure-Container-Access-Manager](https://github.com/MUHSIN-M-P/Secure-Container-Access-Manager)** | [`140e1c0`](https://github.com/MUHSIN-M-P/Secure-Container-Access-Manager/commit/140e1c0d61e5904fd0d2fa155d24f0619762e6b0) some fixes for sql schema and typo fixed | `5/22/2026` |
 
 <!--END_CONTRIBUTED_REPOS-->
 
